@@ -1,7 +1,7 @@
 """
 Módulo para generar boletas en PDF con ReportLab
 """
-
+# CORRIGIENDO BUGS EN LA GENERACIÓN DE BOLETAS
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.units import mm
 from reportlab.lib import colors
